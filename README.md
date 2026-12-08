@@ -24,7 +24,7 @@
 | --- | --- |
 | Project Samp Trilogy 01 | [Watch on YouTube](https://youtu.be/Paa6gkAWRIo) |
 | Project Samp Trilogy 02 | [Watch on YouTube](https://youtu.be/j1Kon3gRfUo) |
-| Project Samp Trilogy 03 | recently |
+| Project Samp Trilogy 03 | coming.. |
 
 ### Project timeline
 
@@ -44,7 +44,7 @@
 | --- | --- |
 | Project Samp Trilogy 01 | [รับชมบน YouTube](https://youtu.be/Paa6gkAWRIo) |
 | Project Samp Trilogy 02 | [รับชมบน YouTube](https://youtu.be/j1Kon3gRfUo) |
-| Project Samp Trilogy 03 | recently |
+| Project Samp Trilogy 03 | coming.. |
 
 ### วันที่เริ่มโปรเจกต์
 
